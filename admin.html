@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1932" />
+    <title>NVP Clinic Team Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="admin-access.css?v=5" />
+  </head>
+  <body>
+    <main class="hero admin-page">
+      <div class="hero-glow"></div>
+      <header class="admin-nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><img src="assets/clinic-logo.png" alt="" /></span>
+          <span class="brand-name">NVP ANIMAL CLINIC</span>
+        </a>
+        <a class="admin-home-link" href="index.html">Clinic home</a>
+      </header>
+
+      <section class="admin-workspace" id="admin-workspace" hidden>
+        <aside class="admin-sidebar" id="admin-sidebar" aria-label="Administration">
+          <div class="sidebar-heading">
+            <p class="form-eyebrow" id="admin-access-label">ADMINISTRATION</p>
+            <p class="admin-user" id="admin-user"></p>
+          </div>
+          <nav class="admin-menu" id="admin-menu" aria-label="Admin menu">
+            <button type="button" class="admin-menu-item is-active" data-page="dashboard" aria-current="page">Dashboard</button>
+            <button type="button" class="admin-menu-item" data-page="user-approval">User Approval</button>
+            <button type="button" class="admin-menu-item" data-page="user-management">User Management</button>
+            <button type="button" class="admin-menu-item" data-page="role-management">Role Management</button>
+            <button type="button" class="admin-menu-item" data-page="pet-records">Pet Records</button>
+            <button type="button" class="admin-menu-item" data-page="appointment-management">Appointment Management</button>
+            <button type="button" class="admin-menu-item" data-page="reservation-management">Reservation Management</button>
+            <button type="button" class="admin-menu-item" data-page="veterinarian-management">Veterinarian Management</button>
+            <button type="button" class="admin-menu-item" data-page="service-management">Service Management</button>
+            <button type="button" class="admin-menu-item" data-page="medical-records">Medical Records</button>
+            <button type="button" class="admin-menu-item" data-page="notifications">Notifications</button>
+            <button type="button" class="admin-menu-item" data-page="reports-analytics">Reports &amp; Analytics</button>
+            <button type="button" class="admin-menu-item" data-page="audit-logs">Audit Logs</button>
+            <button type="button" class="admin-menu-item" data-page="system-settings">System Settings</button>
+            <button type="button" class="admin-menu-item" data-page="my-profile">My Profile</button>
+          </nav>
+          <button class="admin-logout" id="admin-logout" type="button">Logout</button>
+        </aside>
+        <div class="admin-main">
+          <header class="admin-topbar">
+            <a class="brand" href="index.html">
+              <span class="brand-mark"><img src="assets/clinic-logo.png" alt="" /></span>
+              <span class="brand-name">NVP ANIMAL CLINIC</span>
+            </a>
+            <span class="admin-role" id="admin-role"></span>
+          </header>
+          <div class="admin-panel">
+            <div class="admin-heading">
+              <div>
+                <p class="form-eyebrow" id="admin-section-label">ADMINISTRATION</p>
+                <h1 id="admin-page-title">Dashboard</h1>
+                <p class="admin-intro" id="admin-welcome"></p>
+              </div>
+            </div>
+            <p class="form-message" id="admin-message" role="status" aria-live="polite"></p>
+            <div id="admin-page-content" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="admin-access.js?v=15" defer></script>
+  </body>
+</html>

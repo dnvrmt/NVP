@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NVP CLINIC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=9" />
+  </head>
+  <body>
+    <main class="hero" id="home">
+      <div class="hero-glow"></div>
+
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="NVP CLINIC home">
+          <span class="brand-mark">
+            <img src="assets/clinic-logo.png" alt="NVP Animal Clinic logo" />
+          </span>
+          <span class="brand-name">NVP ANIMAL CLINIC</span>
+        </a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#login">Login</a>
+          <a class="nav-register" href="#account-type">Register</a>
+        </div>
+      </nav>
+
+      <section class="hero-content page-view" data-view="home">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          VETERINARY CARE • PET RECORDS • APPOINTMENTS
+        </div>
+
+        <h1>NVP ANIMAL CLINIC</h1>
+        <p class="subtitle">A Veterinary Record and Appointment Management System</p>
+        <p class="locations">NVP CLINIC · 0377 Quezon St, Pinamalayan, Oriental Mindoro</p>
+
+        <h2>Better pet care,<br /><span> made simpler</span> for a healthier tomorrow.</h2>
+        <p class="description">
+          A digital platform designed to organize pet health records, simplify service reservations, 
+          and make veterinary appointments easier for pet owners.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#account-type">Get Started <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#login">Log in</a>
+        </div>
+      </section>
+
+      <section class="form-view page-view" data-view="account-type" hidden>
+        <div class="form-card account-type-card">
+          <a class="form-brand" href="#home">
+            <img src="assets/clinic-logo.png" alt="" />
+            <span>NVP ANIMAL CLINIC</span>
+          </a>
+          <p class="form-eyebrow">CREATE AN ACCOUNT</p>
+          <h1>Choose your account type</h1>
+          <p class="form-intro">Pumili ng account type para magpatuloy sa registration.</p>
+          <div class="account-type-grid">
+            <a class="account-type-option" href="#register/team">
+              <span class="account-type-icon" aria-hidden="true">✚</span>
+              <strong>Admin, Staff, or Veterinarian</strong>
+              <small>Clinic team access, subject to approval</small>
+            </a>
+            <a class="account-type-option" href="#register/client">
+              <span class="account-type-icon" aria-hidden="true">♡</span>
+              <strong>Client</strong>
+              <small>Pet care and appointment services</small>
+            </a>
+          </div>
+          <p class="form-switch"><a href="#home">Back to home</a></p>
+        </div>
+      </section>
+
+      <section class="form-view page-view" data-view="register" hidden>
+        <div class="form-card">
+          <a class="form-brand" href="#home">
+            <img src="assets/clinic-logo.png" alt="" />
+            <span>NVP ANIMAL CLINIC</span>
+          </a>
+          <p class="form-eyebrow" id="register-eyebrow">CLIENT PORTAL</p>
+          <h1 id="register-title">Create your account</h1>
+          <p class="form-intro" id="register-intro">Enter your information to create an account.</p>
+
+          <form id="register-form">
+            <input id="register-account-type" name="account_type" type="hidden" value="client" />
+            <fieldset id="register-role-field" class="role-choice-field" hidden disabled>
+              <legend>User type</legend>
+              <div class="role-choice-grid">
+                <label class="role-choice-option">
+                  <input type="radio" name="team_role" value="admin" required />
+                  <span class="role-choice-copy">
+                    <strong>Admin</strong>
+                  </span>
+                </label>
+                <label class="role-choice-option">
+                  <input type="radio" name="team_role" value="staff" required />
+                  <span class="role-choice-copy">
+                    <strong>Staff</strong>
+                  </span>
+                </label>
+                <label class="role-choice-option">
+                  <input type="radio" name="team_role" value="veterinarian" required />
+                  <span class="role-choice-copy">
+                    <strong>Veterinarian</strong>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+            <label>
+              Full name
+              <input name="full_name" type="text" maxlength="120" autocomplete="name" required />
+            </label>
+            <label>
+              Email address
+              <input name="email" type="email" maxlength="254" autocomplete="email" required />
+            </label>
+            <label>
+              Phone number
+              <input name="phone" type="tel" maxlength="40" autocomplete="tel" required />
+            </label>
+            <label>
+              Address
+              <input name="address" type="text" maxlength="250" autocomplete="street-address" required />
+            </label>
+            <label>
+              Password <span class="field-hint">(at least 8 characters)</span>
+              <input name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required />
+            </label>
+            <label>
+              Confirm password
+              <input name="password_confirm" type="password" minlength="8" maxlength="72" autocomplete="new-password" required />
+            </label>
+            <p class="form-message" id="register-message" role="status" aria-live="polite"></p>
+            <button class="button button-primary form-submit" type="submit">Register</button>
+          </form>
+
+          <p class="form-switch"><span id="register-login-copy">Already have an account?</span> <a id="register-login-link" href="#login">Log in</a></p>
+          <p class="form-switch"><a href="#account-type">Choose a different account type</a></p>
+        </div>
+      </section>
+
+      <section class="form-view page-view" data-view="login" hidden>
+        <div class="form-card">
+          <a class="form-brand" href="#home">
+            <img src="assets/clinic-logo.png" alt="" />
+            <span>NVP ANIMAL CLINIC</span>
+          </a>
+          <p class="form-eyebrow">ACCOUNT LOGIN</p>
+          <h1>Welcome back</h1>
+          <p class="form-intro">Ilagay ang email at password mo. Awtomatikong bubuksan ang portal para sa account mo.</p>
+
+          <form id="login-form">
+            <label>
+              Email address
+              <input name="email" type="email" maxlength="254" autocomplete="username" required />
+            </label>
+            <label>
+              Password
+              <input name="password" type="password" maxlength="72" autocomplete="current-password" required />
+            </label>
+            <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+            <button class="button button-primary form-submit" type="submit">Login</button>
+            <button class="button button-secondary form-submit" id="resend-verification" type="button" hidden>Resend verification email</button>
+          </form>
+
+          <p class="form-switch">Don't have an account? <a href="#account-type">Register</a></p>
+        </div>
+      </section>
+
+      <section class="form-view page-view" data-view="onboarding" hidden>
+        <div class="form-card">
+          <a class="form-brand" href="#home">
+            <img src="assets/clinic-logo.png" alt="" />
+            <span>NVP ANIMAL CLINIC</span>
+          </a>
+          <p class="form-eyebrow">REGISTRATION STATUS</p>
+          <h1 id="onboarding-title">Registration pending</h1>
+          <p class="form-intro" id="onboarding-message" role="status" aria-live="polite">
+            Email verification is complete. Your account is waiting for Admin review.
+          </p>
+          <div class="onboarding-document">
+            <strong>Document to submit</strong>
+            <p id="onboarding-document">Submit the document requested for your account role to the clinic Admin.</p>
+          </div>
+          <button class="button button-secondary form-submit" id="onboarding-logout" type="button">Log out</button>
+          <p class="form-switch"><a href="#login">Back to login</a></p>
+        </div>
+      </section>
+    </main>
+    <script src="app.js?v=15" defer></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1932" />
+    <title>NVP Client Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="client.css?v=4" />
+  </head>
+  <body>
+    <main class="client-page">
+      <aside class="client-sidebar">
+        <div class="sidebar-heading">
+          <p class="form-eyebrow">CLIENT ACCESS</p>
+          <p class="client-user" id="client-user">Client</p>
+        </div>
+        <nav class="client-menu" id="client-menu" aria-label="Client menu">
+          <button type="button" class="client-menu-item is-active" data-page="dashboard">Dashboard</button>
+          <button type="button" class="client-menu-item" data-page="pet-profiles">My Pet Profiles</button>
+          <button type="button" class="client-menu-item" data-page="appointment-booking">Appointment Booking</button>
+          <button type="button" class="client-menu-item" data-page="appointments">My Appointments</button>
+          <button type="button" class="client-menu-item" data-page="service-reservation">Service Reservation</button>
+          <button type="button" class="client-menu-item" data-page="reservations">My Reservations</button>
+          <button type="button" class="client-menu-item" data-page="medical-records">Pet Medical Records</button>
+          <button type="button" class="client-menu-item" data-page="vaccinations">Vaccination History</button>
+          <button type="button" class="client-menu-item" data-page="prescriptions">Prescription Records</button>
+          <button type="button" class="client-menu-item" data-page="payments">Payment History</button>
+          <button type="button" class="client-menu-item" data-page="notifications">Notifications</button>
+          <button type="button" class="client-menu-item" data-page="profile">My Profile</button>
+        </nav>
+        <button class="client-logout" id="client-logout" type="button">Logout</button>
+      </aside>
+      <section class="client-main">
+        <header class="client-topbar">
+          <a class="brand" href="index.html">
+            <span class="brand-mark"><img src="assets/clinic-logo.png" alt="" /></span>
+            <span class="brand-name">NVP ANIMAL CLINIC</span>
+          </a>
+          <span class="client-role">Client</span>
+        </header>
+        <div class="client-panel">
+          <div class="client-heading">
+            <p class="form-eyebrow">CLIENT ACCESS</p>
+            <h1 id="client-page-title">Dashboard</h1>
+            <p id="client-welcome">Welcome to your pet care portal.</p>
+          </div>
+          <div id="client-page-content"></div>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+    <script src="client.js?v=6" defer></script>
+  </body>
+</html>
